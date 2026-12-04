@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Chitkara College Student Portal</title>
+</head>
+<body>
+
+<!-- Skip link: keyboard user can directly jump to the main content -->
+<a href="#home" accesskey="s">Skip to main content</a>
+
+<!-- Header -->
+<header style="text-align:center;">
+<h1 style="color:navy;">Chitkara University</h1>
+<div style="border-top:2px solid navy;"></div>
+<h2 style="color:navy;">College Student Portal</h2>
+<p>Welcome to your student dashboard</p>
+<div style="border-top:2px solid navy;"></div>
+</header>
+
+<!-- Navigation -->
+<nav style="text-align:center; border:2px solid navy; padding:8px;">
+<a href="#home" tabindex="1" accesskey="h">Home</a> |
+<a href="#profile" tabindex="2" accesskey="p">Profile</a> |
+<a href="#registration" tabindex="3" accesskey="r">Registration</a> |
+<a href="#feedback" tabindex="4" accesskey="f">Feedback</a>
+</nav>
+
+<main>
+
+<!-- Home section -->
+<section id="home" style="border:1px solid navy; padding:10px;">
+<h2 style="color:navy;">Home</h2>
+<p>
+Welcome to the College Student Portal. Students can explore courses, view profile information, register for courses and share their feedback.
+</p>
+<a href="https://www.chitkara.edu.in"><button type="button" style="background-color:navy; color:white; padding:8px;">Explore Courses</button></a>
+</section>
+
+<!-- Profile and Registration side by side -->
+<table width="100%">
+<tr>
+
+<!-- Profile -->
+<td valign="top" width="50%">
+<section id="profile" style="border:1px solid navy; padding:10px;">
+<h2 style="color:navy;">Daizy</h2>
+<img src="chitkara photograph.png" alt="Photo of Daizy, B.Tech student" width="120">
+<p><strong>Name:</strong> Daizy</p>
+<p><strong>Course:</strong> B.Tech Computer Science Engineering</p>
+<p><strong>University:</strong> Chitkara University, Punjab</p>
+<button type="button" style="background-color:navy; color:white; padding:8px;">View Profile</button>
+</section>
+</td>
+
+<!-- Registration form -->
+<td valign="top" width="50%">
+<section id="registration" style="border:1px solid navy; padding:10px;">
+<h2 style="color:navy;">Student Registration Form</h2>
+<form>
+<fieldset>
+<legend>Registration Details</legend>
+
+<p>
+<label for="fullname">Full Name:</label><br>
+<input type="text" id="fullname" name="fullname" tabindex="5" required>
+</p>
+
+<p>
+<label for="email">Email Address:</label><br>
+<input type="email" id="email" name="email" tabindex="6" required>
+</p>
+
+<p>
+<label for="course">Select Course:</label><br>
+<select id="course" name="course" tabindex="7" required>
+<option value="">Choose a course</option>
+<option>B.Tech CSE</option>
+<option>BCA</option>
+<option>MBA</option>
+</select>
+</p>
+
+<button type="submit" tabindex="8" style="background-color:green; color:white; padding:8px;">Register</button>
+<button type="reset" tabindex="9" style="background-color:red; color:white; padding:8px;">Reset</button>
+
+</fieldset>
+</form>
+</section>
+</td>
+
+</tr>
+</table>
+
+<!-- Feedback section -->
+<section id="feedback" style="border:1px solid navy; padding:10px;">
+<h2 style="color:navy;">Student Feedback</h2>
+<form>
+<fieldset>
+<legend>Your Feedback</legend>
+
+<p>
+<label for="rating">Rate Our Portal:</label><br>
+<select id="rating" name="rating" tabindex="10" required>
+<option value="">Select a rating</option>
+<option>Excellent</option>
+<option>Good</option>
+<option>Average</option>
+<option>Poor</option>
+</select>
+</p>
+
+<p>
+<label for="message">Write your feedback:</label><br>
+<textarea id="message" name="message" rows="4" cols="40" tabindex="11" required></textarea>
+</p>
+
+<button type="submit" tabindex="12" style="background-color:green; color:white; padding:8px;">Submit Feedback</button>
+
+</fieldset>
+</form>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer style="text-align:center; border-top:2px solid navy;">
+<p><strong>Chitkara University, Rajpura, Punjab</strong></p>
+</footer>
+
+</body>
+</html>
